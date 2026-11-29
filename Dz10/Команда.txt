@@ -1,0 +1,10 @@
+Если не задано иное, проверка выполняется так:
+bash
+
+gcc -std=c11 -Wall -Wextra -pedantic main.c stringfunc.c -o main
+Если компиляция завершается с ошибками или предупреждениями, работа не
+принимается.
+При необходимости преподаватель может ужесточить флалы:
+bash
+
+gcc -std=c11 -Wall -Wextra -Werror -pedantic main.c stringfunc.c -o main
