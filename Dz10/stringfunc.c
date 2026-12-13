@@ -144,7 +144,7 @@ int task2(void)
     while ((ch = getchar()) != EOF) {
         unsigned char b = (unsigned char)ch;
         if (ch == '\n') {
-            if (stroka) {
+            if (stroka!=0) {
                 putchar('!');
             }
             putchar('\n');
@@ -163,7 +163,7 @@ int task2(void)
         return 1;
     }
 
-    if (stroka) {
+    if (stroka!=0) {
         putchar('!');
     }
 
